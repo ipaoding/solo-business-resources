@@ -66,6 +66,7 @@ Master the AI ecosystem for solo business.
 - [AI Tools by Function](https://www.solobusinesshub.com/ai-leverage/ai-tools/) — Comprehensive catalog organized by core functions
 - [AI Tools by Use Case](https://www.solobusinesshub.com/ai-leverage/ai-tools-by-use-case/) — Recommended tools for specific solo business scenarios
 - [AI Tools by Company](https://www.solobusinesshub.com/ai-leverage/ai-tools-by-company/) — Best tools from major providers (OpenAI, Anthropic, Google, ByteDance, etc.)
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### 4. 2026 Recommended Tools
 
